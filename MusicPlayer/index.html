@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body data-theme ="light">
+ <section class="header">
+        <h1>Music Player</h1>
+        <button class="toggleBtn" id="toggleBtn"><div  id="circle">
+            <i class="fa-solid fa-sun"></i>
+        </div></button>
+    </section>
+   
+
+    
+    <section class="container">
+
+        <section class="AllSongs song">
+            <div class="genre">
+                <p>Filter By Genre:</p>
+
+            <select id="genreSelect">
+                <option value="All">All</option>
+                <option value="Hip Hop">Hip Hop</option>
+                <option value="Pop">Pop</option>
+                <option value="Rock">Rock</option>
+            </select>
+            </div>
+
+            <h2>All Songs</h2>
+
+            <section id="songList">
+
+            </section>
+           
+
+        </section>
+
+        <section class="SongCard song">
+
+            <div id="SongCard">
+                <img id="songImg" >
+                 <h2 id="songName"></h2>
+                <p id="songArtist"></p>
+                
+            </div>
+
+            <audio id="audioPlayer" controls></audio>
+
+            <div id="controls">
+                <button id="prev" class="navBtn"><i class="fa-solid fa-angle-left"></i></button>
+                <button id="nxt" class="navBtn"><i class="fa-solid fa-angle-right"></i></button>
+            </div>
+
+            <button id="playListAddBtn" class="plAddBtn">Add to Playlist</button>
+
+        </section>
+
+        <section class="playlist">
+           <div class="cp">
+              <input type="text" class ="in" id="playlistName" placeholder="Enter PlayList Name"/>
+              <button class="btns create-playlist">Create Playlist</button>
+            </div>
+
+              <div class="cp">
+              <input type="text"  class = "in" id="playlistNameSearch" placeholder="Enter PlayList Name to Search"/>
+              <button class="btns  search-playlist">Search Playlist</button>
+            </div>
+
+              <div class="cp">
+              <input type="text" class = "in" id="SongNameSearch" placeholder="Enter songName to Search"/>
+              <button class="btns  search-song">Search Song</button>
+            </div>
+
+        <section class="playList song song1">
+            <h2>Current Playlist</h2>
+            <div id="current-playlist" class="current-playlist">
+
+            </div>
+
+            <h2>All Playlists</h2>
+             <div id="all-playlist" class="all-playlist">
+               
+            </div>
+
+            <button class="btns del"> Delete the PLayList</button>
+        </section>
+        </section>
+      
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
